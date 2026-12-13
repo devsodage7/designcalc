@@ -11,6 +11,12 @@ No build step, no framework, no npm install. Open the file and use it.
 
 **Live demo:** https://devsodage7.github.io/designcalc/
 
+## Android
+
+The [Android Studio project](android/) lives alongside the web calculator. Open `android/` as a Gradle project with JDK 17 and Android SDK 34. Run on Android 7.0 or later. See the [build guide](android/README.md).
+
+The WebView uses the offline snapshot in `android/app/src/main/assets/`. When updating the calculator, copy the root `index.html`, `tests.html` and `assets/` folder there before building. Keep the repository root as the web publishing directory.
+
 ## Why
 
 Workshop and design work needs a fast answer, not a spreadsheet. This tool runs offline on any laptop or phone browser, and every formula is covered by an automated test page so the numbers can be trusted.
