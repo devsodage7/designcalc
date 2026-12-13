@@ -1,0 +1,28 @@
+# Local-only files
+.env
+.env.*
+.secrets
+node_modules/
+dist/
+
+# Gradle / Android build output
+.gradle/
+build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
+gradle/gradle-daemon-jvm.properties
